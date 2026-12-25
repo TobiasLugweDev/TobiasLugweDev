@@ -28,9 +28,9 @@ A responsive automotive marketplace website.
 - CSS
 - JavaScript
 
-Live Website: [View Project](YOUR_FIRST_WEBSITE_URL)
+Live Website: [View Project]( https://tobiaslugwedev.github.io/luxury-car-marketplace/)
 
-Source Code: [GitHub Repository](YOUR_FIRST_REPOSITORY_URL)
+Source Code: [GitHub Repository]( https://tobiaslugwedev.github.io/luxury-car-marketplace/)
 
 ### 2. Lugwe Digital Solutions
 A business website demonstrating digital services.
