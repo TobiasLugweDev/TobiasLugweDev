@@ -1,0 +1,55 @@
+
+# Tobias Lugwe Chiguba
+
+### Junior Web Developer | Kenya
+
+Welcome to my GitHub portfolio!
+
+I am a university student developing practical skills
+in web development and digital services.
+
+## Technical Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- Microsoft Excel
+- Microsoft Word
+- Graphic Design
+- Video Editing
+- Internet Research
+
+## My Projects
+
+### 1. Luxury Car Marketplace
+A responsive automotive marketplace website.
+
+- HTML
+- CSS
+- JavaScript
+
+Live Website: [View Project](YOUR_FIRST_WEBSITE_URL)
+
+Source Code: [GitHub Repository](YOUR_FIRST_REPOSITORY_URL)
+
+### 2. Lugwe Digital Solutions
+A business website demonstrating digital services.
+
+- HTML
+- CSS
+- JavaScript
+
+Live Website: [View Project](YOUR_SECOND_WEBSITE_URL)
+
+Source Code: [GitHub Repository](YOUR_SECOND_REPOSITORY_URL)
+
+## Career Goals
+
+Seeking remote opportunities in:
+- Junior Web Development
+- Virtual Assistance
+- AI Data Annotation
+- Data Entry
+- Digital Content Creation
+
+Location: Kenya
