@@ -32,16 +32,16 @@ Live Website: [View Project]( https://tobiaslugwedev.github.io/luxury-car-market
 
 Source Code: [GitHub Repository]( https://tobiaslugwedev.github.io/luxury-car-marketplace/)
 
-### 2. Lugwe Digital Solutions
+### 2. Digital Solutions
 A business website demonstrating digital services.
 
 - HTML
 - CSS
 - JavaScript
 
-Live Website: [View Project](YOUR_SECOND_WEBSITE_URL)
+Live Website: [View Project](https://tobiaslugwedev.github.io/digital-agency/)
 
-Source Code: [GitHub Repository](YOUR_SECOND_REPOSITORY_URL)
+Source Code: [GitHub Repository](https://tobiaslugwedev.github.io/digital-agency/)
 
 ## Career Goals
 
